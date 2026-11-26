@@ -72,9 +72,10 @@
             display: block;
         }
 
-        body:has(.page:target) #home {
+        body:has(.page:target:not(#home)) #home {
             display: none;
         }
+
     </style>
 </head>
 
@@ -96,6 +97,7 @@
 
         <!-- HOME PAGE -->
         <section id="home" class="page">
+
             <h2>Welcome to My Website</h2>
 
             <p>Hello! Welcome to my personal blog.</p>
@@ -105,13 +107,25 @@
 
             <p>Feel free to explore my website and
             learn more about me.</p>
+
+            <h2>What would you like to know?</h2>
+
+            <p>Choose a topic below to learn more about me:</p>
+
+            <ul>
+                <li>About Me</li>
+                <li>My Hobbies</li>
+                <li>My BSIT Journey</li>
+            </ul>
+
         </section>
 
         <!-- ABOUT ME PAGE -->
         <section id="about" class="page">
+
             <h2>About Me</h2>
 
-            <p>Hello! My name is Christian Dave E. Bustamante</p>
+            <p>Hello! My name is Christian Dave E. Bustamante.</p>
 
             <p>I am a college student taking
             Bachelor of Science in Information Technology.</p>
@@ -121,19 +135,21 @@
 
             <p>My goal is to finish my studies and
             have a successful career in the future.</p>
+
         </section>
 
         <!-- HOBBIES PAGE -->
         <section id="hobbies" class="page">
+
             <h2>My Hobbies</h2>
 
             <p>My hobbies are playing basketball, cooking, listening to music, and playing online games. I enjoy playing basketball because it helps me stay active and have fun with my friends. I also like cooking because I enjoy preparing different kinds of food. Listening to music helps me relax, especially when I have free time. Lastly, I enjoy playing games because they entertain me and give me a chance to have fun. These hobbies make my free time more enjoyable.</p>
 
-           
         </section>
 
         <!-- BSIT JOURNEY PAGE -->
         <section id="journey" class="page">
+
             <h2>My BSIT Journey</h2>
 
             <p>My BSIT journey is a new and exciting experience where I learn about computers, programming, and technology. Sometimes the lessons are challenging, but I always try my best to understand them and improve my skills. As a beginner, I know I still have a lot to learn, but I am willing to work hard and face every challenge. My goal is to become a skilled IT professional and use my knowledge to create something useful in the future.</p>
@@ -141,6 +157,7 @@
             <h2>My Future Goal</h2>
 
             <p>My future goal is to become a successful IT professional and build a career that I can be proud of. I want to improve my programming skills, learn more about technology, and create useful websites and applications. I know that achieving my dreams will take time, patience, and hard work. I will continue learning, practicing, and doing my best in my studies. I hope to use everything I learn in college to have a better future and help my family someday.</p>
+
         </section>
 
     </main>
